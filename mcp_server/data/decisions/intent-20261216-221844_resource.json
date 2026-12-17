@@ -1,0 +1,22 @@
+{
+  "cell_id": "cell-001",
+  "changes": {
+    "slices": {
+      "eMBB": {
+        "min_prb_pct": 30
+      },
+      "URLLC": {
+        "min_prb_pct": 10
+      },
+      "mMTC": {
+        "min_prb_pct": 5
+      }
+    },
+    "target_prb_util_pct": 40,
+    "time_window": "00:00-06:00"
+  },
+  "rationale": "Adjusting resource allocation to support overnight power saving on cell-001. PRB utilization is very low (8.6%-13.0%) during 00:00-06:00, allowing for lower target utilization and reduced minimum PRB guarantees for eMBB while maintaining URLLC and mMTC minimums.",
+  "intent_id": "intent-20261216-221844",
+  "agent": "resource",
+  "saved_at": "2026-12-16T22:20:12"
+}

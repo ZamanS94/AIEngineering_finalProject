@@ -1,0 +1,12 @@
+{
+  "cell_id": "cell-003",
+  "changes": {
+    "phy_trace_granularity": "sampled",
+    "phy_trace_export_mbps": 30,
+    "valid_for_hours": 24
+  },
+  "rationale": "Enabled sampled PHY trace export at 30 Mbps for 24 hours as requested. Peer cloud_agent confirmed no storage or routing constraints.",
+  "intent_id": "intent-20261217-202054",
+  "agent": "physical",
+  "saved_at": "2026-12-17T20:24:21"
+}

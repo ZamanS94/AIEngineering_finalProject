@@ -1,0 +1,51 @@
+{
+  "capabilities": {},
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain"],
+  "description": "Layer 1 physical settings: SSB, bandwidth, CSI/SRS reporting, PHY trace export",
+  "name": "physical_agent",
+  "preferredTransport": "JSONRPC",
+  "protocolVersion": "0.3.0",
+  "skills": [
+    {
+      "description": "Layer 1 physical settings: SSB, bandwidth, CSI/SRS reporting, PHY trace export",
+      "examples": [],
+      "id": "physical_agent",
+      "name": "model",
+      "tags": ["llm"]
+    },
+    {
+      "description": "Read KPI data. source: l1_state, l2_state, l1_timeseries or l2_timeseries.\nOptional cell_id filters to one cell.",
+      "id": "physical_agent-kpi_query",
+      "name": "kpi_query",
+      "tags": ["llm", "tools"]
+    },
+    {
+      "description": "Read this agent's past decisions.",
+      "id": "physical_agent-history_read",
+      "name": "history_read",
+      "tags": ["llm", "tools"]
+    },
+    {
+      "description": "Append one entry (date, intent, action, outcome) to this agent's history.",
+      "id": "physical_agent-history_write",
+      "name": "history_write",
+      "tags": ["llm", "tools"]
+    },
+    {
+      "description": "Save the final decision. decision_json: {\"cell_id\", \"changes\": {...}, \"rationale\"}.\nReturns errors if a limit is broken; fix and call again.",
+      "id": "physical_agent-write_decision",
+      "name": "write_decision",
+      "tags": ["llm", "tools"]
+    },
+    {
+      "description": "Cloud config agent: storage targets, routes, export streams",
+      "id": "physical_agent-cloud_agent",
+      "name": "cloud_agent",
+      "tags": ["llm", "tools"]
+    }
+  ],
+  "supportsAuthenticatedExtendedCard": false,
+  "url": "http://localhost:8111",
+  "version": "0.0.1"
+}

@@ -1,0 +1,26 @@
+{
+  "agent": "l1_physical_agent",
+  "decisions": [
+    {
+      "date": "2026-11-02",
+      "intent_id": "hist-p-001",
+      "summary": "Raised CSI report rate for cell-003 to 10 ms for 6 h",
+      "action": {
+        "cell_id": "cell-003",
+        "csi_report_period_ms": 10
+      },
+      "outcome": "BLER improved from 9.8% to 6.1%; reverted after test"
+    },
+    {
+      "date": "2026-11-09",
+      "intent_id": "hist-p-002",
+      "summary": "Enabled sampled PHY trace for cell-001, 1 h",
+      "action": {
+        "cell_id": "cell-001",
+        "phy_trace_granularity": "sampled",
+        "phy_trace_export_mbps": 15
+      },
+      "outcome": "Ingest ok; no storage alarm"
+    }
+  ]
+}

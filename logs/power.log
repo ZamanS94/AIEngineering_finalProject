@@ -1,0 +1,147 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261214111905
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\power.log -Append | Out-Null; uvicorn root_agent.l2_manager.power_agent.agent:a2a_app --port 8113
+Process ID: 9008
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+INFO:     Started server process [21912]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8113 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54324 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54363 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54363 - "POST / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54324 - "POST / HTTP/1.1" 200 OK
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\asyncio\eve
+nts.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\asyncio\pro
+actor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+INFO:     127.0.0.1:55004 - "POST / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54979 - "POST / HTTP/1.1" 200 OK
+(agenticAI) PS C:\agenticAI\finalProject>
+**********************
+Windows PowerShell transcript start
+Start time: 20261214223215
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\power.log -Append | Out-Null; uvicorn root_agent.l2_manager.power_agent.agent:a2a_app --port 8113
+Process ID: 26088
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+INFO:     Started server process [27052]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8113 (Press CTRL+C to quit)
+(agenticAI) PS C:\agenticAI\finalProject>
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261214230804
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\power.log -Append | Out-Null; uvicorn root_agent.l2_manager.power_agent.agent:a2a_app --port 8113
+Process ID: 14360
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+INFO:     Started server process [5096]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8113 (Press CTRL+C to quit)
+(agenticAI) PS C:\agenticAI\finalProject>
+**********************
+Windows PowerShell transcript start
+Start time: 20261216211104
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\power.log -Append | Out-Null; uvicorn root_agent.l2_manager.power_agent.agent:a2a_app --port 8113
+Process ID: 29552
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+INFO:     Started server process [15132]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8113 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61745 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61784 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61784 - "POST / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61745 - "POST / HTTP/1.1" 200 OK
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\asyncio\eve
+nts.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\asyncio\pro
+actor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+INFO:     127.0.0.1:60977 - "POST / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60953 - "POST / HTTP/1.1" 200 OK
+(agenticAI) PS C:\agenticAI\finalProject>
+**********************
+Windows PowerShell transcript start
+Start time: 20261217195943
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\power.log -Append | Out-Null; uvicorn root_agent.l2_manager.power_agent.agent:a2a_app --port 8113
+Process ID: 19616
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+INFO:     Started server process [5936]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8113 (Press CTRL+C to quit)
+(agenticAI) PS C:\agenticAI\finalProject>

@@ -1,0 +1,33 @@
+{
+  "capabilities": {},
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain"],
+  "description": "Layer 1 manager",
+  "name": "l1_manager",
+  "preferredTransport": "JSONRPC",
+  "protocolVersion": "0.3.0",
+  "skills": [
+    {
+      "description": "Layer 1 manager",
+      "examples": [],
+      "id": "l1_manager",
+      "name": "model",
+      "tags": ["llm"]
+    },
+    {
+      "description": "Physical settings: SSB, bandwidth, CSI/SRS reporting, PHY trace export",
+      "id": "l1_manager-physical_agent",
+      "name": "physical_agent",
+      "tags": ["llm", "tools"]
+    },
+    {
+      "description": "Cloud config: storage targets, routes, export streams, retention",
+      "id": "l1_manager-cloud_agent",
+      "name": "cloud_agent",
+      "tags": ["llm", "tools"]
+    }
+  ],
+  "supportsAuthenticatedExtendedCard": false,
+  "url": "http://localhost:8101",
+  "version": "0.0.1"
+}

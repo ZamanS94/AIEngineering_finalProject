@@ -1,0 +1,307 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261214111835
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\mcp.log -Append | Out-Null; python mcp_server/server.py
+Process ID: 15588
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+                    │                                                                                                  │
+                    │ C:\agenticAI\.venv\Lib\site-packages\fastmcp\tools\base.py:421 in _run                           │
+                    │                                                                                                  │
+                    │                                     ... 7 frames hidden ...                                      │
+                    │                                                                                                  │
+                    │ C:\agenticAI\.venv\Lib\site-packages\fastmcp\tools\function_tool.py:95 in wrapper                │
+                    │                                                                                                  │
+                    │ C:\agenticAI\finalProject\mcp_server\server.py:56 in history_write                               │
+                    │                                                                                                  │
+                    │    53 │   h = json.loads(p.read_text())                                                          │
+                    │    54 │   e = json.loads(entry_json)                                                             │
+                    │    55 │   e.setdefault("date", str(date.today()))                                                │
+                    │ ❱  56 │   h.append(e)                                                                            │
+                    │    57 │   p.write_text(json.dumps(h, indent=2))                                                  │
+                    │    58 │   return {"saved": True}                                                                 │
+                    │    59                                                                                            │
+                    ╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+                    AttributeError: 'dict' object has no attribute 'append'
+INFO:     127.0.0.1:54377 - "DELETE /mcp HTTP/1.1" 200 OK
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\agenticAI\.venv\Lib\site-packages\mcp\server\streamable_http.py", line 765, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\agenticAI\.venv\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\agenticAI\.venv\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+(agenticAI) PS C:\agenticAI\finalProject>
+**********************
+Windows PowerShell transcript start
+Start time: 20261214222143
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\mcp.log -Append | Out-Null; python mcp_server/server.py
+Process ID: 1964
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+
+                    ╭──────────────────────────────────────────────────────────────────────────────╮
+                    │                                                                              │
+                    │                                                                              │
+                    │                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+                    │                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+                    │                                                                              │
+                    │                                                                              │
+                    │                                FastMCP 3.4.11                                │
+                    │                            https://gofastmcp.com                             │
+                    │                                                                              │
+                    │                  �  Server:      ran-data, 3.4.11                            │
+                    │                  �� Deploy free: https://horizon.prefect.io                  │
+                    │                                                                              │
+                    ╰──────────────────────────────────────────────────────────────────────────────╯
+                    ╭──────────────────────────────────────────────────────────────────────────────╮
+                    │                          �� Update available: 4.2.9                          │
+                    │                      Run: pip install --upgrade fastmcp                      │
+                    ╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/14/26 22:21:51] INFO     Starting MCP server 'ran-data' with transport 'http' on                    transport.py:361
+                             http://0.0.0.0:8080/mcp
+INFO:     Started server process [25028]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+(agenticAI) PS C:\agenticAI\finalProject>
+**********************
+Windows PowerShell transcript start
+Start time: 20261214222639
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\mcp.log -Append | Out-Null; python mcp_server/server.py
+Process ID: 8624
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+
+                    ╭──────────────────────────────────────────────────────────────────────────────╮
+                    │                                                                              │
+                    │                                                                              │
+                    │                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+                    │                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+                    │                                                                              │
+                    │                                                                              │
+                    │                                FastMCP 3.4.11                                │
+                    │                            https://gofastmcp.com                             │
+                    │                                                                              │
+                    │                  �  Server:      ran-data, 3.4.11                            │
+                    │                  �� Deploy free: https://horizon.prefect.io                  │
+                    │                                                                              │
+                    ╰──────────────────────────────────────────────────────────────────────────────╯
+                    ╭──────────────────────────────────────────────────────────────────────────────╮
+                    │                          �� Update available: 4.2.9                          │
+                    │                      Run: pip install --upgrade fastmcp                      │
+                    ╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/14/26 22:26:53] INFO     Starting MCP server 'ran-data' with transport 'http' on                    transport.py:361
+                             http://0.0.0.0:8080/mcp
+INFO:     Started server process [7860]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+(agenticAI) PS C:\agenticAI\finalProject>
+**********************
+Windows PowerShell transcript start
+Start time: 20261216211037
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\mcp.log -Append | Out-Null; python mcp_server/server.py
+Process ID: 19176
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+INFO:     127.0.0.1:60988 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60990 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60992 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50544 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50546 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50549 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50506 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55244 - "DELETE /mcp HTTP/1.1" 200 OK
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\agenticAI\.venv\Lib\site-packages\mcp\server\streamable_http.py", line 765, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\agenticAI\.venv\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\agenticAI\.venv\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+INFO:     127.0.0.1:55246 - "DELETE /mcp HTTP/1.1" 200 OK
+ERROR:mcp.server.streamable_http:Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\agenticAI\.venv\Lib\site-packages\mcp\server\streamable_http.py", line 765, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\agenticAI\.venv\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\agenticAI\.venv\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+(agenticAI) PS C:\agenticAI\finalProject>
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261216220913
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\mcp.log -Append | Out-Null; python mcp_server/server.py
+Process ID: 25248
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+INFO:     127.0.0.1:57398 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57400 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52732 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52734 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52736 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52738 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58928 - "DELETE /mcp HTTP/1.1" 200 OK
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\agenticAI\.venv\Lib\site-packages\mcp\server\streamable_http.py", line 765, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\agenticAI\.venv\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\agenticAI\.venv\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+INFO:     127.0.0.1:58930 - "DELETE /mcp HTTP/1.1" 200 OK
+ERROR:mcp.server.streamable_http:Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\agenticAI\.venv\Lib\site-packages\mcp\server\streamable_http.py", line 765, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\agenticAI\.venv\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\agenticAI\.venv\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+**********************
+Windows PowerShell transcript start
+Start time: 20261217194951
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\mcp.log -Append | Out-Null; python mcp_server/server.py
+Process ID: 20344
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Traceback (most recent call last):
+  File "C:\agenticAI\finalProject\mcp_server\server.py", line 6, in <module>
+    from ddgs import DDGS
+ModuleNotFoundError: No module named 'ddgs'
+(agenticAI) PS C:\agenticAI\finalProject>
+**********************
+Windows PowerShell transcript start
+Start time: 20261217195900
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\mcp.log -Append | Out-Null; python mcp_server/server.py
+Process ID: 10656
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+
+                    ╭──────────────────────────────────────────────────────────────────────────────╮
+                    │                                                                              │
+                    │                                                                              │
+                    │                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+                    │                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+                    │                                                                              │
+                    │                                                                              │
+                    │                                FastMCP 3.4.11                                │
+                    │                            https://gofastmcp.com                             │
+                    │                                                                              │
+                    │                  �  Server:      ran-data, 3.4.11                            │
+                    │                  �� Deploy free: https://horizon.prefect.io                  │
+                    │                                                                              │
+                    ╰──────────────────────────────────────────────────────────────────────────────╯
+                    ╭──────────────────────────────────────────────────────────────────────────────╮
+                    │                         �� Update available: 4.2.10                          │
+                    │                      Run: pip install --upgrade fastmcp                      │
+                    ╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/17/26 19:59:04] INFO     Starting MCP server 'ran-data' with transport 'http' on                    transport.py:361
+                             http://127.0.0.1:8080/mcp
+INFO:     Started server process [13084]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+(agenticAI) PS C:\agenticAI\finalProject>

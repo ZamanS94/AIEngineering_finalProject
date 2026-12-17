@@ -1,0 +1,18 @@
+{
+  "cell_id": "cell-003",
+  "changes": {
+    "streams": [
+      {
+        "stream": "kpm_metrics",
+        "target": "minio-edge-02",
+        "fallback_target": "minio-core-01",
+        "route": "route-B",
+        "retention_days": 30
+      }
+    ]
+  },
+  "rationale": "Increased monitoring requested for cell-003. Moved kpm_metrics to minio-edge-02 via route-B to utilize low latency (4ms) and low loss (0.02%). Target ingest limit (400mbps) is well above the stream rate (12mbps) plus 20% margin. Peer physical_agent confirmed no planned PHY trace increases.",
+  "intent_id": "intent-20261216-222257",
+  "agent": "cloud",
+  "saved_at": "2026-12-16T22:24:18"
+}

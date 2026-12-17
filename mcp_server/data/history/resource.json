@@ -1,0 +1,26 @@
+{
+  "agent": "l2_resource_control_agent",
+  "decisions": [
+    {
+      "date": "2026-10-30",
+      "intent_id": "hist-r-001",
+      "summary": "Raised eMBB min PRB share on cell-002 to 60% for a concert",
+      "action": {
+        "cell_id": "cell-002",
+        "slice": "eMBB",
+        "min_prb_pct": 60
+      },
+      "outcome": "No congestion; URLLC unaffected"
+    },
+    {
+      "date": "2026-11-10",
+      "intent_id": "hist-r-002",
+      "summary": "Lowered target PRB utilization on cell-001 to 65%",
+      "action": {
+        "cell_id": "cell-001",
+        "target_prb_util_pct": 65
+      },
+      "outcome": "Peak PRB stayed under 85%"
+    }
+  ]
+}

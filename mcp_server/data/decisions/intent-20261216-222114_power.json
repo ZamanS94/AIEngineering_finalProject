@@ -1,0 +1,13 @@
+{
+  "cell_id": "cell-002",
+  "changes": {
+    "total_tx_power_dbm": 40,
+    "cell_sleep_mode": "light",
+    "time_window": "00:00-08:00",
+    "expected_energy_saving_pct": 8
+  },
+  "rationale": "PRB utilization is low (10.4% to 18.4%) during the 00:00-08:00 window, justifying a power reduction and light sleep mode. Peer resource_agent confirmed no conflicting slice/load changes in this window.",
+  "intent_id": "intent-20261216-222114",
+  "agent": "power",
+  "saved_at": "2026-12-16T22:22:11"
+}

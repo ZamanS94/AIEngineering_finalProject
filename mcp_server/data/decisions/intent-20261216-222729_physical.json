@@ -1,0 +1,12 @@
+{
+  "cell_id": "cell-003",
+  "changes": {
+    "phy_trace_granularity": "sampled",
+    "phy_trace_export_mbps": 20,
+    "valid_for_hours": 24
+  },
+  "rationale": "Enabled sampled PHY trace export for diagnostics as requested. Export rate set to 20 Mbps to maintain stability, verified with cloud_agent that target minio-edge-02 has sufficient capacity and route bandwidth.",
+  "intent_id": "intent-20261216-222729",
+  "agent": "physical",
+  "saved_at": "2026-12-16T22:28:23"
+}

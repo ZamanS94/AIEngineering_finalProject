@@ -1,0 +1,51 @@
+{
+  "capabilities": {},
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain"],
+  "description": "Layer 2 radio resources: slice PRB shares and target PRB utilization",
+  "name": "resource_agent",
+  "preferredTransport": "JSONRPC",
+  "protocolVersion": "0.3.0",
+  "skills": [
+    {
+      "description": "Layer 2 radio resources: slice PRB shares and target PRB utilization",
+      "examples": [],
+      "id": "resource_agent",
+      "name": "model",
+      "tags": ["llm"]
+    },
+    {
+      "description": "Read KPI data. source: l1_state, l2_state, l1_timeseries or l2_timeseries.\nOptional cell_id filters to one cell.",
+      "id": "resource_agent-kpi_query",
+      "name": "kpi_query",
+      "tags": ["llm", "tools"]
+    },
+    {
+      "description": "Read this agent's past decisions.",
+      "id": "resource_agent-history_read",
+      "name": "history_read",
+      "tags": ["llm", "tools"]
+    },
+    {
+      "description": "Append one entry (date, intent, action, outcome) to this agent's history.",
+      "id": "resource_agent-history_write",
+      "name": "history_write",
+      "tags": ["llm", "tools"]
+    },
+    {
+      "description": "Save the final decision. decision_json: {\"cell_id\", \"changes\": {...}, \"rationale\"}.\nReturns errors if a limit is broken; fix and call again.",
+      "id": "resource_agent-write_decision",
+      "name": "write_decision",
+      "tags": ["llm", "tools"]
+    },
+    {
+      "description": "Power agent: tx power, SSB power, sleep mode",
+      "id": "resource_agent-power_agent",
+      "name": "power_agent",
+      "tags": ["llm", "tools"]
+    }
+  ],
+  "supportsAuthenticatedExtendedCard": false,
+  "url": "http://localhost:8114",
+  "version": "0.0.1"
+}

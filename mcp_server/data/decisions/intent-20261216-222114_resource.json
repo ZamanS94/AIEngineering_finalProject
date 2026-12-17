@@ -1,0 +1,22 @@
+{
+  "cell_id": "cell-002",
+  "changes": {
+    "slices": {
+      "eMBB": {
+        "min_prb_pct": 65
+      },
+      "URLLC": {
+        "min_prb_pct": 10
+      },
+      "mMTC": {
+        "min_prb_pct": 5
+      }
+    },
+    "target_prb_util_pct": 80,
+    "time_window": "18:00-00:00"
+  },
+  "rationale": "Increasing eMBB minimum PRB allocation to 65% to guarantee resources during high-traffic period (18:00-00:00) where DL PRB utilization currently peaks near 97%. Target PRB utilization adjusted to 80% to allow headroom. Power agent confirmed no planned power reductions.",
+  "intent_id": "intent-20261216-222114",
+  "agent": "resource",
+  "saved_at": "2026-12-16T22:22:13"
+}

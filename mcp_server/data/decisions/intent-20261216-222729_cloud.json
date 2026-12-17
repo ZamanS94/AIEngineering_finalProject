@@ -1,0 +1,18 @@
+{
+  "cell_id": "cell-003",
+  "changes": {
+    "streams": [
+      {
+        "stream": "kpm_metrics",
+        "target": "minio-edge-02",
+        "fallback_target": "minio-core-01",
+        "route": "route-B",
+        "retention_days": 1
+      }
+    ]
+  },
+  "rationale": "Configuring kpm_metrics export to minio-edge-02 for cell-003 as requested. Target minio-edge-02 is available with an ingest limit (400 Mbps) well above the stream rate (12 Mbps + 20% buffer). Route-B is selected due to its low loss (0.02% < 0.2%). Fallback set to minio-core-01. Peer physical_agent confirmed no PHY trace rate increases.",
+  "intent_id": "intent-20261216-222729",
+  "agent": "cloud",
+  "saved_at": "2026-12-16T22:28:22"
+}

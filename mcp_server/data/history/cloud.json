@@ -1,0 +1,25 @@
+{
+  "agent": "l1_cloud_config_agent",
+  "decisions": [
+    {
+      "date": "2026-10-20",
+      "intent_id": "hist-c-001",
+      "summary": "Moved gnb_logs retention from 30 to 14 days",
+      "action": {
+        "stream": "gnb_logs",
+        "retention_days": 14
+      },
+      "outcome": "core storage usage down 1.8 TB"
+    },
+    {
+      "date": "2026-11-05",
+      "intent_id": "hist-c-002",
+      "summary": "Rejected route-C for kpm_metrics (loss 0.30% above 0.2% limit)",
+      "action": {
+        "stream": "kpm_metrics",
+        "route": "route-A"
+      },
+      "outcome": "kept route-A"
+    }
+  ]
+}

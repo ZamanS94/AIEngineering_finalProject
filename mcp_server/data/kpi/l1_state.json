@@ -1,0 +1,165 @@
+{
+  "phy_config": {
+    "cell-001": {
+      "area": "urban_macro",
+      "band": "n78",
+      "channel_bandwidth_mhz": 100,
+      "scs_khz": 30,
+      "ssb_period_ms": 20,
+      "ssb_block_power_dbm": -10,
+      "csi_report_period_ms": 20,
+      "srs_period_ms": 40,
+      "phy_trace_granularity": "off",
+      "phy_trace_export_mbps": 0.0
+    },
+    "cell-002": {
+      "area": "stadium",
+      "band": "n78",
+      "channel_bandwidth_mhz": 100,
+      "scs_khz": 30,
+      "ssb_period_ms": 20,
+      "ssb_block_power_dbm": -10,
+      "csi_report_period_ms": 20,
+      "srs_period_ms": 40,
+      "phy_trace_granularity": "off",
+      "phy_trace_export_mbps": 0.0
+    },
+    "cell-003": {
+      "area": "suburban",
+      "band": "n28",
+      "channel_bandwidth_mhz": 20,
+      "scs_khz": 15,
+      "ssb_period_ms": 20,
+      "ssb_block_power_dbm": -14,
+      "csi_report_period_ms": 20,
+      "srs_period_ms": 40,
+      "phy_trace_granularity": "off",
+      "phy_trace_export_mbps": 0.0
+    },
+    "cell-004": {
+      "area": "rural",
+      "band": "n78",
+      "channel_bandwidth_mhz": 60,
+      "scs_khz": 30,
+      "ssb_period_ms": 20,
+      "ssb_block_power_dbm": -8,
+      "csi_report_period_ms": 20,
+      "srs_period_ms": 40,
+      "phy_trace_granularity": "off",
+      "phy_trace_export_mbps": 0.0
+    }
+  },
+  "cloud_config": {
+    "storage_targets": [
+      {
+        "id": "minio-core-01",
+        "role": "current_primary",
+        "location": "core-dc",
+        "capacity_tb": 20,
+        "used_tb": 14.2,
+        "ingest_limit_mbps": 800,
+        "latency_ms": 18,
+        "cost_per_tb_month_eur": 20,
+        "status": "available"
+      },
+      {
+        "id": "s3-regional-02",
+        "role": "secondary",
+        "location": "regional-dc",
+        "capacity_tb": 50,
+        "used_tb": 21.0,
+        "ingest_limit_mbps": 600,
+        "latency_ms": 11,
+        "cost_per_tb_month_eur": 23,
+        "status": "available"
+      },
+      {
+        "id": "minio-edge-02",
+        "role": "candidate",
+        "location": "edge-site-oulu",
+        "capacity_tb": 8,
+        "used_tb": 1.1,
+        "ingest_limit_mbps": 400,
+        "latency_ms": 4,
+        "cost_per_tb_month_eur": 31,
+        "status": "available"
+      },
+      {
+        "id": "archive-cold-01",
+        "role": "archive",
+        "location": "core-dc",
+        "capacity_tb": 200,
+        "used_tb": 96.0,
+        "ingest_limit_mbps": 100,
+        "latency_ms": 60,
+        "cost_per_tb_month_eur": 4,
+        "status": "available"
+      }
+    ],
+    "routes": [
+      {
+        "id": "route-A",
+        "path": "edge->backbone->core-dc",
+        "capacity_mbps": 1000,
+        "used_mbps": 520,
+        "latency_ms": 18,
+        "loss_pct": 0.1,
+        "status": "up"
+      },
+      {
+        "id": "route-B",
+        "path": "edge->local-breakout->edge-site-oulu",
+        "capacity_mbps": 600,
+        "used_mbps": 90,
+        "latency_ms": 4,
+        "loss_pct": 0.02,
+        "status": "up"
+      },
+      {
+        "id": "route-C",
+        "path": "edge->transport-backup->regional-dc",
+        "capacity_mbps": 300,
+        "used_mbps": 40,
+        "latency_ms": 35,
+        "loss_pct": 0.3,
+        "status": "up"
+      }
+    ],
+    "export_streams": [
+      {
+        "stream": "kpm_metrics",
+        "cells": [
+          "cell-001",
+          "cell-002",
+          "cell-003",
+          "cell-004"
+        ],
+        "rate_mbps": 12,
+        "target": "minio-core-01",
+        "route": "route-A",
+        "retention_days": 30
+      },
+      {
+        "stream": "gnb_logs",
+        "cells": [
+          "cell-001",
+          "cell-002",
+          "cell-003",
+          "cell-004"
+        ],
+        "rate_mbps": 25,
+        "target": "minio-core-01",
+        "route": "route-A",
+        "retention_days": 14
+      },
+      {
+        "stream": "phy_trace",
+        "cells": [],
+        "rate_mbps": 0,
+        "target": "minio-core-01",
+        "route": "route-A",
+        "retention_days": 3
+      }
+    ]
+  }
+}

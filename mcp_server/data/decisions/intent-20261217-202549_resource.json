@@ -1,0 +1,11 @@
+{
+  "cell_id": "cell-001",
+  "changes": {
+    "target_prb_util_pct": 60
+  },
+  "rationale": "Monitoring PRB utilization during overnight hours (00:00-06:00). Since power_agent is not reducing power, a slight lowering of target PRB utilization ensures headroom and stability while monitoring baseline performance.",
+  "time_window": "00:00-06:00",
+  "intent_id": "intent-20261217-202549",
+  "agent": "resource",
+  "saved_at": "2026-12-17T20:28:28"
+}

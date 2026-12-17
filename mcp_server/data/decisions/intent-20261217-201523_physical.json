@@ -1,0 +1,13 @@
+{
+  "cell_id": "cell-003",
+  "changes": {
+    "csi_report_period_ms": 10,
+    "phy_trace_granularity": "sampled",
+    "phy_trace_export_mbps": 30,
+    "valid_for_hours": 24
+  },
+  "rationale": "Enabling detailed CSI/SRS reporting as requested. Lowering csi_report_period_ms to 10ms and enabling sampled PHY trace export at 30 Mbps for 24 hours to provide the necessary diagnostic visibility. Cloud agent confirmed sufficient storage and route capacity.",
+  "intent_id": "intent-20261217-201523",
+  "agent": "physical",
+  "saved_at": "2026-12-17T20:18:58"
+}

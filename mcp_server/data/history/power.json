@@ -1,0 +1,25 @@
+{
+  "agent": "l2_power_control_agent",
+  "decisions": [
+    {
+      "date": "2026-10-28",
+      "intent_id": "hist-pw-001",
+      "summary": "Reduced cell-004 SSB power by 2 dB at night",
+      "action": {
+        "cell_id": "cell-004",
+        "ssb_block_power_dbm": -10
+      },
+      "outcome": "Energy -3%; edge RSRP complaints none"
+    },
+    {
+      "date": "2026-11-12",
+      "intent_id": "hist-pw-002",
+      "summary": "Tried total_tx_power 40 dBm on cell-003; reverted",
+      "action": {
+        "cell_id": "cell-003",
+        "total_tx_power_dbm": 40
+      },
+      "outcome": "BLER rose above 10%; reverted after 2 h"
+    }
+  ]
+}

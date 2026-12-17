@@ -1,0 +1,18 @@
+{
+  "cell_id": "cell-003",
+  "changes": {
+    "streams": [
+      {
+        "stream": "phy_trace",
+        "target": "minio-edge-02",
+        "fallback_target": "minio-core-01",
+        "route": "route-B",
+        "retention_days": 3
+      }
+    ]
+  },
+  "rationale": "Enabling phy_trace export for cell-003 to support detailed CSI/SRS reporting. minio-edge-02 selected as primary target due to low latency (4ms) and sufficient ingest limit (400 Mbps) for expected trace rates. route-B used for optimal path (loss 0.02% < 0.2% limit). Peer physical_agent confirmed no sudden rate increases expected.",
+  "intent_id": "intent-20261217-201523",
+  "agent": "cloud",
+  "saved_at": "2026-12-17T20:18:58"
+}

@@ -1,0 +1,290 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261214111845
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\physical.log -Append | Out-Null; uvicorn root_agent.l1_manager.physical_agent.agent:a2a_app --port 8111
+Process ID: 23508
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+INFO:     Started server process [2592]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8111 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49228 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49262 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49262 - "POST / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49228 - "POST / HTTP/1.1" 200 OK
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\asyncio\eve
+nts.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\asyncio\pro
+actor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+INFO:     127.0.0.1:58208 - "POST / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58181 - "POST / HTTP/1.1" 200 OK
+(agenticAI) PS C:\agenticAI\finalProject>
+**********************
+Windows PowerShell transcript start
+Start time: 20261214222153
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\physical.log -Append | Out-Null; uvicorn root_agent.l1_manager.physical_agent.agent:a2a_app --port 8111
+Process ID: 5844
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+    module = importlib.import_module(module_str)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\importlib\_
+_init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1126, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1126, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1126, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "C:\agenticAI\finalProject\root_agent\__init__.py", line 1, in <module>
+    from . import agent
+  File "C:\agenticAI\finalProject\root_agent\agent.py", line 6, in <module>
+    from event_log import LOG_CALLBACKS
+ModuleNotFoundError: No module named 'event_log'
+(agenticAI) PS C:\agenticAI\finalProject>
+**********************
+Windows PowerShell transcript start
+Start time: 20261214222654
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\physical.log -Append | Out-Null; uvicorn root_agent.l1_manager.physical_agent.agent:a2a_app --port 8111
+Process ID: 13900
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+  File "<frozen importlib._bootstrap>", line 1126, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "C:\agenticAI\finalProject\root_agent\__init__.py", line 1, in <module>
+    from . import agent
+  File "C:\agenticAI\finalProject\root_agent\agent.py", line 10, in <module>
+    root_agent = SequentialAgent(
+                 ^^^^^^^^^^^^^^^^
+  File "C:\agenticAI\.venv\Lib\site-packages\pydantic\main.py", line 280, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 3 validation errors for SequentialAgent
+before_tool_callback
+  Extra inputs are not permitted [type=extra_forbidden, input_value=<function before_tool at 0x000001767F0B7560>, input_
+type=function]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+after_tool_callback
+  Extra inputs are not permitted [type=extra_forbidden, input_value=<function after_tool at 0x000001767F0B7600>, input_t
+ype=function]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+after_model_callback
+  Extra inputs are not permitted [type=extra_forbidden, input_value=<function after_model at 0x000001767F0B76A0>, input_
+type=function]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+(agenticAI) PS C:\agenticAI\finalProject>
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261214230748
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\physical.log -Append | Out-Null; uvicorn root_agent.l1_manager.physical_agent.agent:a2a_app --port 8111
+Process ID: 19244
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+INFO:     Started server process [23896]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8111 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50634 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50669 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50669 - "POST / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50634 - "POST / HTTP/1.1" 200 OK
+(agenticAI) PS C:\agenticAI\finalProject>
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261216205516
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\physical.log -Append | Out-Null; uvicorn root_agent.l1_manager.physical_agent.agent:a2a_app --port 8111
+Process ID: 26008
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1126, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1126, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "C:\agenticAI\finalProject\root_agent\__init__.py", line 1, in <module>
+    from . import agent
+  File "C:\agenticAI\finalProject\root_agent\agent.py", line 4, in <module>
+    from .intake_agent.agent import intake_agent
+  File "C:\agenticAI\finalProject\root_agent\intake_agent\agent.py", line 9, in <module>
+    intake_agent = LlmAgent(
+                   ^^^^^^^^^
+  File "C:\agenticAI\.venv\Lib\site-packages\pydantic\main.py", line 280, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for LlmAgent
+api_base
+  Extra inputs are not permitted [type=extra_forbidden, input_value='https://api.lehmus-ai.oulu.fi/v1', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+(agenticAI) PS C:\agenticAI\finalProject>
+**********************
+Windows PowerShell transcript start
+Start time: 20261216211049
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\physical.log -Append | Out-Null; uvicorn root_agent.l1_manager.physical_agent.agent:a2a_app --port 8111
+Process ID: 24656
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+INFO:     Started server process [9388]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8111 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60745 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51306 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51306 - "POST / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60745 - "POST / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63550 - "POST / HTTP/1.1" 200 OK
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\asyncio\eve
+nts.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\asyncio\pro
+actor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+INFO:     127.0.0.1:63531 - "POST / HTTP/1.1" 200 OK
+(agenticAI) PS C:\agenticAI\finalProject>
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261216221708
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\physical.log -Append | Out-Null; uvicorn root_agent.l1_manager.physical_agent.agent:a2a_app --port 8111
+Process ID: 29992
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261217195909
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\physical.log -Append | Out-Null; uvicorn root_agent.l1_manager.physical_agent.agent:a2a_app --port 8111
+Process ID: 2072
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+INFO:     Started server process [5696]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8111 (Press CTRL+C to quit)
+(agenticAI) PS C:\agenticAI\finalProject>

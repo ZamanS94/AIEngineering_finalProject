@@ -1,0 +1,118 @@
+{
+  "power_config": {
+    "cell-001": {
+      "total_tx_power_dbm": 46,
+      "ssb_block_power_dbm": -10,
+      "ul_p0_pusch_alphaset": -4,
+      "ul_alpha": 0.8,
+      "cell_sleep_mode": "disabled",
+      "energy_saving_profile": "none"
+    },
+    "cell-002": {
+      "total_tx_power_dbm": 46,
+      "ssb_block_power_dbm": -10,
+      "ul_p0_pusch_alphaset": -4,
+      "ul_alpha": 0.8,
+      "cell_sleep_mode": "disabled",
+      "energy_saving_profile": "none"
+    },
+    "cell-003": {
+      "total_tx_power_dbm": 43,
+      "ssb_block_power_dbm": -14,
+      "ul_p0_pusch_alphaset": -6,
+      "ul_alpha": 0.7,
+      "cell_sleep_mode": "disabled",
+      "energy_saving_profile": "none"
+    },
+    "cell-004": {
+      "total_tx_power_dbm": 46,
+      "ssb_block_power_dbm": -8,
+      "ul_p0_pusch_alphaset": -2,
+      "ul_alpha": 1.0,
+      "cell_sleep_mode": "disabled",
+      "energy_saving_profile": "none"
+    }
+  },
+  "resource_config": {
+    "cell-001": {
+      "total_prb": 273,
+      "slices": {
+        "eMBB": {
+          "min_prb_pct": 50,
+          "max_prb_pct": 90
+        },
+        "URLLC": {
+          "min_prb_pct": 10,
+          "max_prb_pct": 30
+        },
+        "mMTC": {
+          "min_prb_pct": 5,
+          "max_prb_pct": 20
+        }
+      },
+      "target_prb_util_pct": 70,
+      "carrier_state": "active",
+      "scheduler": "proportional_fair"
+    },
+    "cell-002": {
+      "total_prb": 273,
+      "slices": {
+        "eMBB": {
+          "min_prb_pct": 50,
+          "max_prb_pct": 90
+        },
+        "URLLC": {
+          "min_prb_pct": 10,
+          "max_prb_pct": 30
+        },
+        "mMTC": {
+          "min_prb_pct": 5,
+          "max_prb_pct": 20
+        }
+      },
+      "target_prb_util_pct": 70,
+      "carrier_state": "active",
+      "scheduler": "proportional_fair"
+    },
+    "cell-003": {
+      "total_prb": 106,
+      "slices": {
+        "eMBB": {
+          "min_prb_pct": 50,
+          "max_prb_pct": 90
+        },
+        "URLLC": {
+          "min_prb_pct": 10,
+          "max_prb_pct": 30
+        },
+        "mMTC": {
+          "min_prb_pct": 5,
+          "max_prb_pct": 20
+        }
+      },
+      "target_prb_util_pct": 70,
+      "carrier_state": "active",
+      "scheduler": "proportional_fair"
+    },
+    "cell-004": {
+      "total_prb": 162,
+      "slices": {
+        "eMBB": {
+          "min_prb_pct": 50,
+          "max_prb_pct": 90
+        },
+        "URLLC": {
+          "min_prb_pct": 10,
+          "max_prb_pct": 30
+        },
+        "mMTC": {
+          "min_prb_pct": 5,
+          "max_prb_pct": 20
+        }
+      },
+      "target_prb_util_pct": 70,
+      "carrier_state": "active",
+      "scheduler": "proportional_fair"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261214111330
+Username: DESKTOP-98O8FPA\PC
+RunAs User: DESKTOP-98O8FPA\PC
+Configuration Name: 
+Machine: DESKTOP-98O8FPA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command cd 'C:\agenticAI\finalProject'; ..\.venv\Scripts\Activate.ps1; $env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\.log -Append | Out-Null;
+Process ID: 13416
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+(agenticAI) PS C:\agenticAI\finalProject>

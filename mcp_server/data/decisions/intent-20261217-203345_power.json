@@ -1,0 +1,13 @@
+{
+  "cell_id": "cell-002",
+  "changes": {
+    "total_tx_power_dbm": 40,
+    "cell_sleep_mode": "light",
+    "time_window": "00:00-06:00",
+    "expected_energy_saving_pct": 12
+  },
+  "rationale": "PRB utilization is consistently low (10-18%) between 00:00 and 06:00. Resource agent confirmed no planned changes in this window.",
+  "intent_id": "intent-20261217-203345",
+  "agent": "power",
+  "saved_at": "2026-12-17T20:36:37"
+}

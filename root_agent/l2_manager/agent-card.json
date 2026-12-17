@@ -1,0 +1,35 @@
+{
+  "name": "l2_manager",
+  "description": "Layer 2 manager: receives an intent, decides which worker (power or resource) is affected, sends each one an instruction, and reports their decisions.",
+  "url": "http://localhost:8102",
+  "version": "0.0.1",
+  "protocolVersion": "0.3.0",
+  "preferredTransport": "JSONRPC",
+  "capabilities": {},
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain"],
+  "supportsAuthenticatedExtendedCard": false,
+  "skills": [
+    {
+      "id": "l2_manager-coordinate",
+      "name": "coordinate_l2_workers",
+      "description": "Route an intent to the power and/or resource worker, with a peer-check instruction, and summarize their decisions and conflicts.",
+      "tags": ["manager", "routing"],
+      "examples": ["Minimize power overnight on cell-001"]
+    },
+    {
+      "id": "l2_manager-power_agent",
+      "name": "power_agent",
+      "description": "Power control: transmit power, energy saving, sleep modes, power caps",
+      "tags": ["llm", "tools"],
+      "examples": []
+    },
+    {
+      "id": "l2_manager-resource_agent",
+      "name": "resource_agent",
+      "description": "Resource control: PRB allocation, scheduling, load balancing, resource limits",
+      "tags": ["llm", "tools"],
+      "examples": []
+    }
+  ]
+}

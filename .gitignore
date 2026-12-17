@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build
+build/
+dist/
+wheels/
+
+# Virtual environments
+.venv/
+.venv-adk/
+
+# Sensitive files
+.env
+.env.*
+
+# ADK local session data
+.adk/
+**/.adk/
+
+# Generated files
+.ipynb_checkpoints/

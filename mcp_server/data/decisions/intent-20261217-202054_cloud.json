@@ -1,0 +1,18 @@
+{
+  "cell_id": "cell-003",
+  "changes": {
+    "streams": [
+      {
+        "stream": "kpm_metrics",
+        "target": "minio-edge-02",
+        "fallback_target": "minio-core-01",
+        "route": "route-B",
+        "retention_days": 1
+      }
+    ]
+  },
+  "rationale": "Target minio-edge-02 is available with 400 Mbps limit (well above the 12 Mbps stream rate + 20%). Route-B has a loss of 0.02% (< 0.2% limit). Peer physical_agent confirmed no increase in PHY trace export rate.",
+  "intent_id": "intent-20261217-202054",
+  "agent": "cloud",
+  "saved_at": "2026-12-17T20:24:15"
+}

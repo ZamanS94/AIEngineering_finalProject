@@ -1,0 +1,22 @@
+{
+  "cell_id": "cell-002",
+  "changes": {
+    "slices": {
+      "eMBB": {
+        "min_prb_pct": 70
+      },
+      "URLLC": {
+        "min_prb_pct": 10
+      },
+      "mMTC": {
+        "min_prb_pct": 5
+      }
+    },
+    "target_prb_util_pct": 80,
+    "time_window": "18:00-00:00"
+  },
+  "rationale": "Increasing eMBB guaranteed PRB share to 70% due to high demand (peak util >96% in 18:00-21:00) and ensuring target utilization supports the load. Peer power_agent confirmed no power reductions during this window.",
+  "intent_id": "intent-20261217-203345",
+  "agent": "resource",
+  "saved_at": "2026-12-17T20:36:37"
+}
