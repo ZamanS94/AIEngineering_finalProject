@@ -26,7 +26,7 @@ Each worker reads KPIs and history through MCP. It asks its same-layer peer once
 - Windows with PowerShell, or macOS, with Python 3.11
 - Internet access (model API and web search)
 - Free ports: 8080, 8101, 8102, 8111, 8112, 8113, 8114
-- A model API key, set as `LEHMUS_API_KEY` in an external `.env` file. This is a University of Oulu Lehmus key. Other users need their own key, or must change the model in `root_agent/llm.py`.
+- A model API key, set as `LEHMUS_API_KEY` in the `.env` file. This is a University of Oulu Lehmus key. Other users need their own key, or must change the model in `root_agent/llm.py`
 
 ## Step-by-step: how to run
 
@@ -44,9 +44,9 @@ cd AIEngineering_finalProject
 On Windows:
 
 ```powershell
-python -m venv C:\venvs\ran-agents
+python -m venv .venv
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
-C:\venvs\ran-agents\Scripts\Activate.ps1
+.\.venv\Scripts\Activate.ps1
 ```
 
 On macOS:
@@ -62,13 +62,13 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-4. Create a file named `.env` in the parent directory of the project root, outside the project folder. For example, if the project is located at `C:\agenticAI\finalProject`, create the `.env` file at `C:\agenticAI\.env`. Add the model API key:
+4. Create a file named `.env` in the project folder. Add the model API key:
 
 ```env
 LEHMUS_API_KEY=your_key_here
 ```
 
-The application loads the API key from this external file. Do not place `.env` inside the project folder or commit it to GitHub.
+The application loads the API key from this file.
 
 5. Start all seven servers (MCP server, four workers, two managers).
 
