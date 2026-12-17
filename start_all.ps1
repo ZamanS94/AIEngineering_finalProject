@@ -16,7 +16,7 @@ foreach ($s in $servers) {
 if ($busy.Count -gt 0) { Write-Host "Ports already in use: $busy. Run stop_all.ps1 first."; exit }
 
 foreach ($s in $servers) {
-  Start-Process powershell -ArgumentList "-NoExit","-Command","cd '$PWD'; ..\.venv\Scripts\Activate.ps1; `$env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\$($s.name).log -Append | Out-Null; $($s.cmd)"
+  Start-Process powershell -ArgumentList "-NoExit","-Command","cd '$PWD'; .\.venv\Scripts\Activate.ps1; `$env:PYTHONWARNINGS='ignore'; Start-Transcript -Path logs\$($s.name).log -Append | Out-Null; $($s.cmd)"
   $up = $false
   for ($i = 0; $i -lt 30 -and -not $up; $i++) {
     Start-Sleep 2
