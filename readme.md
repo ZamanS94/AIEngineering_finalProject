@@ -4,7 +4,7 @@ A multi-agent system that turns an operator's request in plain language (for exa
 
 ## Architecture
 
-```
+```text
 root_agent (SequentialAgent)
  |- intake_agent                 checks the request, creates the structured intent
  |- review loop (max 3 rounds)   rag_classifier (web search) + critic_agent
@@ -23,67 +23,103 @@ Each worker reads KPIs and history through MCP. It asks its same-layer peer once
 
 ## Requirements
 
-- Windows with PowerShell and Python 3.11
+- Windows with PowerShell, or macOS, with Python 3.11
 - Internet access (model API and web search)
 - Free ports: 8080, 8101, 8102, 8111, 8112, 8113, 8114
-- A model API key as LEHMUS_API_KEY="cm_api_xx"
+- A model API key, set as `LEHMUS_API_KEY` in an external `.env` file. This is a University of Oulu Lehmus key. Other users need their own key, or must change the model in `root_agent/llm.py`.
 
 ## Step-by-step: how to run
 
-1. Get the project and open PowerShell in its folder.
+Use the same PowerShell window (Windows) or Terminal window (macOS) for steps 2 to 6.
 
-```powershell
-git clone <repo-url>
-cd <project-folder>
+1. Get the project and open PowerShell (Windows) or Terminal (macOS) in its folder.
+
+```bash
+git clone https://github.com/ZamanS94/AIEngineering_finalProject.git
+cd AIEngineering_finalProject
 ```
 
 2. Create and activate one virtual environment.
 
-```powershell
-python -m venv C:\venvs\ran-agents
-C:\venvs\ran-agents\Scripts\Activate.ps1
-```
-3. Install the pinned dependencies (google-adk 1.39.1, a2a-sdk 0.3.26, fastmcp 3.4.11, litellm 1.105.7, python-dotenv 1.1.0, ddgs 9.16.1).
+On Windows:
 
 ```powershell
+python -m venv C:\venvs\ran-agents
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+C:\venvs\ran-agents\Scripts\Activate.ps1
+```
+
+On macOS:
+
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate
+```
+
+3. Install the pinned dependencies (google-adk 1.39.1, a2a-sdk 0.3.26, fastmcp 3.4.11, litellm 1.105.7, python-dotenv 1.1.0, ddgs 9.16.1).
+
+```bash
 python -m pip install -r requirements.txt
 ```
 
-4. Create a file named `.env` in the project folder and add the model API key as LEHMUS_API_KEY.
+4. Create a file named `.env` in the parent directory of the project root, outside the project folder. For example, if the project is located at `C:\agenticAI\finalProject`, create the `.env` file at `C:\agenticAI\.env`. Add the model API key:
+
+```env
+LEHMUS_API_KEY=your_key_here
+```
+
+The application loads the API key from this external file. Do not place `.env` inside the project folder or commit it to GitHub.
 
 5. Start all seven servers (MCP server, four workers, two managers).
 
+On Windows:
+
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\start_all.ps1
+```
+
+On macOS:
+
+```bash
+chmod +x start_all.sh stop_all.sh
+./start_all.sh
 ```
 
 Wait until ports 8080, 8101, 8102 and 8111 to 8114 all show `UP`.
 
 6. Start the root pipeline and type a request.
 
-```powershell
+```bash
 adk run root_agent
 ```
 
-7. Try the given intents from the Test intents table. The processing takes time. After a successful task, a decision will be written. Check the result in `data\decisions`. There is one file per worker involved.
+7. Try the given intents from the Test intents table. Each request takes about 2 to 3 minutes. The final result is shown in the CLI on the `[dispatcher_agent]:` line. After a successful task, the decisions are written to `mcp_server/data/decisions`, one file per worker involved.
 
 8. Stop all servers when you are done.
 
+On Windows:
+
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\stop_all.ps1
+```
+
+On macOS:
+
+```bash
+./stop_all.sh
 ```
 
 Restart all servers after any code or prompt change, because every agent runs as its own process.
 
 ## Data
 
-Everything the agents need is in the `data` folder of the MCP server folder. Do not delete it.
+Everything the agents need is in the `data` folder of the `mcp_server` folder. Do not delete it.
 
 | Folder | Contents | Access |
 | --- | --- | --- |
-| `data/kpi/` | `l1_state.json`, `l1_phy_timeseries.csv`, `l2_state.json`, `l2_timeseries.csv` | Read only |
-| `data/history/` | `physical.json`, `cloud.json`, `power.json`, `resource.json` | Read only |
-| `data/decisions/` | `<intent_id>_<agent>.json` | Written by the workers |
+| `mcp_server/data/kpi/` | `l1_state.json`, `l1_phy_timeseries.csv`, `l2_state.json`, `l2_timeseries.csv` | Read only |
+| `mcp_server/data/history/` | `physical.json`, `cloud.json`, `power.json`, `resource.json` | Read only |
+| `mcp_server/data/decisions/` | `<intent_id>_<agent>.json` | Written by the workers |
 
 All data is synthetic. Only the classifier's web search returns real data.
 
@@ -96,7 +132,7 @@ All data is synthetic. Only the classifier's web search returns real data.
 | Minimize power overnight on cell-001 | L2 | power (and resource) |
 | Guarantee eMBB PRBs on cell-002 from 18:00 to midnight | L2 | resource (and power) |
 
-A request unrelated to the RAN, such as "capital of finland", is rejected before it reaches a manager. And worker agent selection can be interchanged by the managers. 
+A request unrelated to the RAN, such as "capital of finland", is rejected before it reaches a manager. The managers may sometimes choose a different worker than expected.
 
 ## Declaration of AI use
 
