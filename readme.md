@@ -26,32 +26,30 @@ Each worker reads KPIs and history through MCP. It asks its same-layer peer once
 - Windows with PowerShell and Python 3.11
 - Internet access (model API and web search)
 - Free ports: 8080, 8101, 8102, 8111, 8112, 8113, 8114
-- A model API key
+- A model API key as LEHMUS_API_KEY="cm_api_xx"
 
 ## Step-by-step: how to run
 
 1. Get the project and open PowerShell in its folder.
 
 ```powershell
-git clone <your-repository-url>
+git clone <repo-url>
 cd <project-folder>
 ```
 
-2. Create and activate one virtual environment. Use only this one for every step.
+2. Create and activate one virtual environment.
 
 ```powershell
-python -m venv .venv
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
-.\.venv\Scripts\Activate.ps1
+python -m venv C:\venvs\ran-agents
+C:\venvs\ran-agents\Scripts\Activate.ps1
 ```
-
 3. Install the pinned dependencies (google-adk 1.39.1, a2a-sdk 0.3.26, fastmcp 3.4.11, litellm 1.105.7, python-dotenv 1.1.0, ddgs 9.16.1).
 
 ```powershell
 python -m pip install -r requirements.txt
 ```
 
-4. Create a file named `.env` in the project folder and add your model API key. Use the variable name that the model setup in the project expects.
+4. Create a file named `.env` in the project folder and add the model API key as LEHMUS_API_KEY.
 
 5. Start all seven servers (MCP server, four workers, two managers).
 
@@ -67,7 +65,7 @@ Wait until ports 8080, 8101, 8102 and 8111 to 8114 all show `UP`.
 adk run root_agent
 ```
 
-7. Check the result in `data\decisions`. There is one file per worker involved.
+7. Try the given intents from the Test intents table. The processing takes time. After a successful task, a decision will be written. Check the result in `data\decisions`. There is one file per worker involved.
 
 8. Stop all servers when you are done.
 
